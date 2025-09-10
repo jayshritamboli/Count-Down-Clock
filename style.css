@@ -1,0 +1,21 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+}
+
+body{
+	background-color: #000;
+	height:100vh;
+	color:#39ff14;
+	display: flex;
+	justify-content:center;
+	align-items:center;
+	
+}
+.Count-down-clock{
+	font-size: 68px;
+	text-shadow: 10px 10px 15px #17d4fe;
+	font-family: "Oranienbaum", serif;
+
+}
